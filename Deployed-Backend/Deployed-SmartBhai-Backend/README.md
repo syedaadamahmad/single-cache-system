@@ -1,4 +1,4 @@
-# Flight Coupon Assistant Backend
+# Flight Coupon Assistant Backend | This has single-tier caching system only.
 
 A FastAPI-based backend service that provides an intelligent flight coupon and discount assistant using RAG (Retrieval-Augmented Generation) with MongoDB Atlas vector search and AWS Bedrock embeddings.
 
@@ -268,3 +268,4 @@ response = requests.post("http://localhost:8000/chat", json={
 - Manages MongoDB Atlas connections
 - Handles error scenarios gracefully
 - Provides collection management utilities
+
